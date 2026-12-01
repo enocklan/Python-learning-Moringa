@@ -6,19 +6,23 @@ y = int(5)
 z = float(7)
 age=23
 
-student_name ="enock"
+student_name = str(input("Enter your name: "))
+mpesa_balance = int(input("Enter your mpesa balance: "))
+
 is_present = True
-mpesa_balance =200
+
+
 
 print(x)
 print(y)
 print(z)
-print(mpesa_balance)
+
 
 print(type(x))
 print(type(y))
 print(type(z))
 print(student_name) 
+
 
 print(f"Good morning {student_name}, happy Birthday! you just turned {age}")
 
@@ -28,8 +32,7 @@ print(f"Good morning {student_name}, happy Birthday! you just turned {age}")
 
 
 if age >=18 and mpesa_balance >= 1000:
-    print( f"You are eligible for a student loan")
+    print( f"Hello {student_name}, you are eligible for a student loan")
     
 else:
-    print(f"You are not eligible for a student loan")
-
+    print(f"Hello {student_name}, you are not eligible for a student loan")
