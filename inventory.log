@@ -1,0 +1,8 @@
+2026-12-03 10:28:45,993 -Inventory file is empty or contains invalid json! - ERROR
+2026-12-03 10:29:01,232 -Product price  and quantity  should be an interger!  - ERROR
+2026-12-03 10:29:06,445 -Inventory file is empty or contains invalid json! - ERROR
+2026-12-03 10:29:15,435 -Product Rice added successfully - INFO
+2026-12-03 10:29:15,436 -Inventory saved successfully! - INFO
+2026-12-03 10:33:55,099 - Inventory file loaded successfully - INFO
+2026-12-03 10:34:13,840 - Product Bread added successfully - INFO
+2026-12-03 10:34:13,842 - Inventory saved successfully! - INFO

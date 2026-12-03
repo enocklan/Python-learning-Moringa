@@ -1,0 +1,10 @@
+{
+    "Rice": {
+        "quantity": 3,
+        "price": 45.0
+    },
+    "Bread": {
+        "quantity": 10,
+        "price": 33.0
+    }
+}
